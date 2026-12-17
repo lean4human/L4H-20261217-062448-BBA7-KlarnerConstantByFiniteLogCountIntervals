@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "64271229eaf6d6596b9ff489c998521cc1f26c2a6c9e0b201953f34ca66792c0",
-      "source": {
-        "revision": "24f098f68f8abce2912826b1827ed8faae793146",
-        "path": "README.md",
-        "sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec",
-        "authors": [
-          "The Open Problems Project editors"
-        ],
-        "locator": "Problem 37, Partial and Related Results, value of the growth constant",
-        "prior_credit": "TOPP credits Klarner with the limit and asks for its precise value. This interval specification uses Bui’s splitting estimate. The decimal 4.0626 in TOPP is empirical."
-      },
       "reading": {
         "en": {
           "statement": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$.",
@@ -35,7 +23,43 @@
           "title": "用有限区间确定 Klarner 常数",
           "value": "端点只用有限多个计数，区间长度趋于零，从而唯一确定实数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The Lean sequences have arbitrary initial values at zero. Only positive indices enter the bounds. A maximum can occur at either endpoint.",
+        "correspondence": {
+          "conclusion": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$.",
+          "correspondence": "Writing W(n)=(7n)^3 t(n), Bui’s split for n greater than 4k gives i+j=n with both parts at least k and at least n/5. Thus 7ij is at least n squared and W(n) is at most W(i)W(j). Induct from k through 4k to bound the logarithmic rate by B_k+E_k. Supermultiplicativity gives the opposite inequality and convergence. Each orbit has at most eight members, so the other two limits agree.",
+          "definitions": "Grow from a singleton by one edge step, subtract coordinate minima and deduplicate. The images of these sets under quarter turns and all eight symmetries count one-sided and free orbits. The index i realizes the displayed maximum.",
+          "hypotheses": "Use $n\\ge1$ distinct unit square cells of the integer lattice, connected across full edges. Holes are allowed. Count up to translation, up to translation and rotation, or up to all lattice isometries, respectively. Write $t(n),c(n),f(n)$ for these fixed, one-sided and free counts. For each integer $k\\ge1$ put $B_k=\\max_{k\\le m\\le4k}\\log(t(m))/m$ over integers and $E_k=3\\log(28k)/k$.",
+          "reviewer": "site-review-jB1mQ6Art4ytTBfDGkoKJlQv4fxd6jzEVePxnO4WgPw",
+          "scope": "The intervals specify the value to arbitrary log precision. Uniqueness follows because two possible logarithms differ by at most every E_k. No closed expression or proof of the empirical digits is asserted.",
+          "source_statement": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$."
+        },
+        "dependencies": "Finite square-lattice enumeration, logarithms, real powers and limits.",
+        "domains": "Positive integer orders, real logarithms and ordinary sequential limits.",
+        "evidence": {
+          "audit_sha256": "fa96ff3c67f5521cf83f83ff4b58285cc5e43880a8c83980cc5dc02db22effed",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4e25c1c7ade43a892e1710c5ebf51c41991faff8d28632a81040ba74128308f5"
+        },
+        "nonvacuity": "Each positive order contains a strip, so all logarithms used in the intervals have positive arguments.",
+        "preparer": "site-publication-24f098f68f8abce2912826b1827ed8faae793146",
+        "reviewer": "site-review-jB1mQ6Art4ytTBfDGkoKJlQv4fxd6jzEVePxnO4WgPw",
+        "source_sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec",
+        "target_digest": "64271229eaf6d6596b9ff489c998521cc1f26c2a6c9e0b201953f34ca66792c0"
+      },
+      "source": {
+        "authors": [
+          "The Open Problems Project editors"
+        ],
+        "locator": "Problem 37, Partial and Related Results, value of the growth constant",
+        "path": "README.md",
+        "prior_credit": "TOPP credits Klarner with the limit and asks for its precise value. This interval specification uses Bui’s splitting estimate. The decimal 4.0626 in TOPP is empirical.",
+        "revision": "24f098f68f8abce2912826b1827ed8faae793146",
+        "sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec"
+      },
+      "state": "ready",
+      "target_digest": "64271229eaf6d6596b9ff489c998521cc1f26c2a6c9e0b201953f34ca66792c0"
     }
   }
 }

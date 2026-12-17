@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The value assigned at order zero cannot affect a limit at infinity.",
+      "clause": "fixed",
+      "conclusion": "Taking the inverse real exponent gives the root for the specified order.",
+      "definitions": "The positive index is shifted down by one before the fixed growth procedure.",
+      "dependencies": "The finite count is cast into the reals before the real power is formed.",
+      "hypotheses": "Use distinct integer cells sharing full sides. No convexity or absence of holes is imposed on the unrestricted count.",
+      "nonvacuity": "At every positive order the horizontal bar gives a connected example, so all three class counts are positive.",
+      "quantifiers": "One real logarithm works for all three limits and every positive integer scale. The maximizing index can vary with the scale.",
+      "scope_and_credit": "Klarner gets credit for existence. Bui Lemmas one and two supply supporting inequalities. The proposed enclosure adds the accuracy bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order two the fixed count is two and each quotient count is one.",
+      "clause": "limit",
+      "conclusion": "The two symmetry quotients have the same exponential rate as the fixed count.",
+      "definitions": "Exponentiating the same real number gives each convergence target.",
+      "dependencies": "Each symmetry orbit has at most eight members, whose root correction tends to one.",
+      "hypotheses": "Use distinct integer cells sharing full sides. No convexity or absence of holes is imposed on the unrestricted count.",
+      "nonvacuity": "At every positive order the horizontal bar gives a connected example, so all three class counts are positive.",
+      "quantifiers": "One real logarithm works for all three limits and every positive integer scale. The maximizing index can vary with the scale.",
+      "scope_and_credit": "Klarner gets credit for existence. Bui Lemmas one and two supply supporting inequalities. The proposed enclosure adds the accuracy bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At scale one the range covers orders one through four and includes the domino.",
+      "clause": "precision",
+      "conclusion": "Its logarithmic rate bounds the common logarithm from below and the explicit width bounds the shortfall.",
+      "definitions": "The maximizing index lies between the scale and four times the scale, endpoints included.",
+      "dependencies": "Supermultiplicativity gives the lower endpoint. The weighted split propagates the upper endpoint from the finite window.",
+      "hypotheses": "Use distinct integer cells sharing full sides. No convexity or absence of holes is imposed on the unrestricted count.",
+      "nonvacuity": "At every positive order the horizontal bar gives a connected example, so all three class counts are positive.",
+      "quantifiers": "One real logarithm works for all three limits and every positive integer scale. The maximizing index can vary with the scale.",
+      "scope_and_credit": "Klarner gets credit for existence. Bui Lemmas one and two supply supporting inequalities. The proposed enclosure adds the accuracy bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every positive integer scale gives a positive error. No bound is imposed at zero.",
+      "clause": "width",
+      "conclusion": "Widths converge to zero and force uniqueness even without nested intervals.",
+      "definitions": "The error is three times the logarithm of twenty-eight times the scale divided by that scale.",
+      "dependencies": "Sublinear growth of the logarithm makes this a genuine arbitrary precision specification.",
+      "hypotheses": "Use distinct integer cells sharing full sides. No convexity or absence of holes is imposed on the unrestricted count.",
+      "nonvacuity": "At every positive order the horizontal bar gives a connected example, so all three class counts are positive.",
+      "quantifiers": "One real logarithm works for all three limits and every positive integer scale. The maximizing index can vary with the scale.",
+      "scope_and_credit": "Klarner gets credit for existence. Bui Lemmas one and two supply supporting inequalities. The proposed enclosure adds the accuracy bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4e25c1c7ade43a892e1710c5ebf51c41991faff8d28632a81040ba74128308f5",
+  "repository": "lean4human/L4H-20261217-062448-BBA7-KlarnerConstantByFiniteLogCountIntervals",
+  "reviewer_operation": "site-review-jB1mQ6Art4ytTBfDGkoKJlQv4fxd6jzEVePxnO4WgPw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All three root sequences have one limit. Each positive scale has an attained maximum over a closed finite range and an explicit error. The vanishing error ensures that the specification distinguishes any two proposed values.",
+  "source_digest": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec",
+  "target_id": "proposition"
+}

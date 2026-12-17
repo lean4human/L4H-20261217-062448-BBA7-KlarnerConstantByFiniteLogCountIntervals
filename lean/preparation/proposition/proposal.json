@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "fixed",
+      "id": "fixed",
+      "lean_fragment": "fixedN37 n ^ (n : ℝ)⁻¹",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\lambda",
+      "id": "limit",
+      "lean_fragment": "𝓝 (Real.exp L)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "precise value",
+      "id": "precision",
+      "lean_fragment": "logRate37 i ≤ L ∧ L ≤ logRate37 i + error37 k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "precise value",
+      "id": "width",
+      "lean_fragment": "Tendsto error37 atTop (𝓝 0)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-24f098f68f8abce2912826b1827ed8faae793146",
+  "reading": {
+    "en": {
+      "contribution": "The interval endpoints use finitely many counts and the width tends to zero, determining a unique real number.",
+      "credit": "TOPP credits Klarner with the limit and asks for its precise value. This interval specification uses Bui’s splitting estimate. The decimal 4.0626 in TOPP is empirical.",
+      "motivation": "A limit alone does not say how much information a finite table yields.",
+      "statement": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$.",
+      "title": "Determining Klarner’s constant by finite intervals"
+    },
+    "zh": {
+      "contribution": "端点只用有限多个计数，区间长度趋于零，从而唯一确定实数。",
+      "credit": "TOPP 将极限归功于 Klarner，并问其精确值。这里用 Bui 的切分估计给出区间表示。原页的 4.0626 是经验估计。",
+      "motivation": "只知道极限存在，还无法判断一张有限数表能给出多精确的估计。",
+      "statement": "证明 $E_k\\to0$，且存在实数 $L$ 使三种计数的 $n$ 次方根均收敛到 $\\lambda=e^L$，对每个 $k\\ge1$ 都有 $B_k\\le L\\le B_k+E_k$。",
+      "title": "用有限区间确定 Klarner 常数"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-062448-BBA7-KlarnerConstantByFiniteLogCountIntervals",
+  "review_scope": {
+    "boundary_cases": "The Lean sequences have arbitrary initial values at zero. Only positive indices enter the bounds. A maximum can occur at either endpoint.",
+    "correspondence": {
+      "conclusion": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$.",
+      "correspondence": "Writing W(n)=(7n)^3 t(n), Bui’s split for n greater than 4k gives i+j=n with both parts at least k and at least n/5. Thus 7ij is at least n squared and W(n) is at most W(i)W(j). Induct from k through 4k to bound the logarithmic rate by B_k+E_k. Supermultiplicativity gives the opposite inequality and convergence. Each orbit has at most eight members, so the other two limits agree.",
+      "definitions": "Grow from a singleton by one edge step, subtract coordinate minima and deduplicate. The images of these sets under quarter turns and all eight symmetries count one-sided and free orbits. The index i realizes the displayed maximum.",
+      "hypotheses": "Use $n\\ge1$ distinct unit square cells of the integer lattice, connected across full edges. Holes are allowed. Count up to translation, up to translation and rotation, or up to all lattice isometries, respectively. Write $t(n),c(n),f(n)$ for these fixed, one-sided and free counts. For each integer $k\\ge1$ put $B_k=\\max_{k\\le m\\le4k}\\log(t(m))/m$ over integers and $E_k=3\\log(28k)/k$.",
+      "reviewer": "site-review-jB1mQ6Art4ytTBfDGkoKJlQv4fxd6jzEVePxnO4WgPw",
+      "scope": "The intervals specify the value to arbitrary log precision. Uniqueness follows because two possible logarithms differ by at most every E_k. No closed expression or proof of the empirical digits is asserted.",
+      "source_statement": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$."
+    },
+    "dependencies": "Finite square-lattice enumeration, logarithms, real powers and limits.",
+    "domains": "Positive integer orders, real logarithms and ordinary sequential limits.",
+    "nonvacuity": "Each positive order contains a strip, so all logarithms used in the intervals have positive arguments.",
+    "preparer": "site-publication-24f098f68f8abce2912826b1827ed8faae793146",
+    "reviewer": "site-review-jB1mQ6Art4ytTBfDGkoKJlQv4fxd6jzEVePxnO4WgPw",
+    "source_sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec",
+    "target_digest": "64271229eaf6d6596b9ff489c998521cc1f26c2a6c9e0b201953f34ca66792c0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "The Open Problems Project editors"
+    ],
+    "locator": "Problem 37, Partial and Related Results, value of the growth constant",
+    "path": "README.md",
+    "prior_credit": "TOPP credits Klarner with the limit and asks for its precise value. This interval specification uses Bui’s splitting estimate. The decimal 4.0626 in TOPP is empirical.",
+    "revision": "24f098f68f8abce2912826b1827ed8faae793146",
+    "sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec"
+  },
+  "source_digest": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec",
+  "sources": {
+    "README.md": {
+      "sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics\nimport Mathlib.Data.Finset.Union\nimport Mathlib.Data.Finset.Card\nimport Mathlib.Data.Finset.Max\n\nabbrev Cell37 := ℤ × ℤ\nabbrev Shape37 := Finset Cell37\n\ndef near37 (p : Cell37) : Shape37 :=\n  {(p.1+1,p.2), (p.1-1,p.2), (p.1,p.2+1), (p.1,p.2-1)}\n\ndef step37 (S : Shape37) : Finset Shape37 :=\n  ((S.biUnion near37).filter (fun y => y ∉ S)).image (fun y => insert y S)\n\ndef move37 (d p : Cell37) : Cell37 := (p.1 + d.1, p.2 + d.2)\n\ndef translate37 (d : Cell37) (s : Shape37) := s.image (move37 d)\n\ndef low37 (f : Cell37 → ℤ) (s : Shape37) : ℤ :=\n  if h : s.Nonempty then (s.image f).min' (h.image f) else 0\n\ndef offset37 (s : Shape37) : Cell37 := (-low37 Prod.fst s, -low37 Prod.snd s)\n\ndef norm37 (s : Shape37) := translate37 (offset37 s) s\n\ndef fixed37 : ℕ → Finset Shape37\n  | 0 => {{(0,0)}}\n  | k+1 => (fixed37 k).biUnion (fun s => (step37 s).image norm37)\n\ndef turn37 (p : Cell37) : Cell37 := (-p.2,p.1)\ndef reflect37 (p : Cell37) : Cell37 := (-p.1,p.2)\ndef R37 (s : Shape37) := s.image turn37\ndef F37 (s : Shape37) := s.image reflect37\n\ndef spins37 (s : Shape37) : Finset Shape37 :=\n  {norm37 s,norm37 (R37 s),norm37 (R37 (R37 s)),norm37 (R37 (R37 (R37 s)))}\n\ndef full37 (s : Shape37) : Finset Shape37 := spins37 s ∪ spins37 (F37 s)\n\nnoncomputable def fixedN37 (n : ℕ) : ℝ := ((fixed37 (n-1)).card : ℝ)\n\nnoncomputable def orbitN37 (code : Shape37 → Finset Shape37) (n : ℕ) : ℝ :=\n  (((fixed37 (n-1)).image code).card : ℝ)\n\nnoncomputable def logRate37 (n : ℕ) : ℝ := Real.log (fixedN37 n) / n\n\nnoncomputable def error37 (k : ℕ) : ℝ := 3 * Real.log (28 * (k : ℝ)) / (k : ℝ)\n\nopen Filter Topology\n\ndef wishpool_target_prop : Prop :=\n  Tendsto error37 atTop (𝓝 0) ∧\n  ∃ L : ℝ,\n    Tendsto (fun n : ℕ => fixedN37 n ^ (n : ℝ)⁻¹) atTop (𝓝 (Real.exp L)) ∧\n    Tendsto (fun n : ℕ => orbitN37 spins37 n ^ (n : ℝ)⁻¹) atTop (𝓝 (Real.exp L)) ∧\n    Tendsto (fun n : ℕ => orbitN37 full37 n ^ (n : ℝ)⁻¹) atTop (𝓝 (Real.exp L)) ∧\n    ∀ k : ℕ, 1 ≤ k → ∃ i, k ≤ i ∧ i ≤ 4*k ∧\n      (∀ m, k ≤ m → m ≤ 4*k → logRate37 m ≤ logRate37 i) ∧\n      logRate37 i ≤ L ∧ L ≤ logRate37 i + error37 k",
+    "state": "preparing",
+    "target_digest": "64271229eaf6d6596b9ff489c998521cc1f26c2a6c9e0b201953f34ca66792c0"
+  },
+  "target_id": "proposition"
+}
