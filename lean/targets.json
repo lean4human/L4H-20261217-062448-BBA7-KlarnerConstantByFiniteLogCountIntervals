@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-062448-BBA7-KlarnerConstantByFiniteLogCountIntervals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "64271229eaf6d6596b9ff489c998521cc1f26c2a6c9e0b201953f34ca66792c0",
+      "source": {
+        "revision": "24f098f68f8abce2912826b1827ed8faae793146",
+        "path": "README.md",
+        "sha256": "5c088551a87ea3c780554db9b677691d917b0f5343498e89db0e695427e4b3ec",
+        "authors": [
+          "The Open Problems Project editors"
+        ],
+        "locator": "Problem 37, Partial and Related Results, value of the growth constant",
+        "prior_credit": "TOPP credits Klarner with the limit and asks for its precise value. This interval specification uses Bui’s splitting estimate. The decimal 4.0626 in TOPP is empirical."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove that $E_k\\to0$ and there exists a real $L$ such that the $n$th roots of all three counts converge to $\\lambda=e^L$ and $B_k\\le L\\le B_k+E_k$ for every $k\\ge1$.",
+          "title": "Determining Klarner’s constant by finite intervals",
+          "value": "The interval endpoints use finitely many counts and the width tends to zero, determining a unique real number."
+        },
+        "zh": {
+          "statement": "证明 $E_k\\to0$，且存在实数 $L$ 使三种计数的 $n$ 次方根均收敛到 $\\lambda=e^L$，对每个 $k\\ge1$ 都有 $B_k\\le L\\le B_k+E_k$。",
+          "title": "用有限区间确定 Klarner 常数",
+          "value": "端点只用有限多个计数，区间长度趋于零，从而唯一确定实数。"
+        }
+      }
+    }
+  }
 }
